@@ -1,5 +1,8 @@
 Welcome to the CloudGet wiki!
 
+`Download:`
+[https://github.com/jamesheck2019/CloudGet/releases](https://github.com/jamesheck2019/CloudGet/releases)
+
 * more then 30 cloud provider supported
 * multi-file downloading
 * downloading progress tracking
