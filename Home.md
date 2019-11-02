@@ -10,6 +10,6 @@ Welcome to the CloudGet wiki!
 * easy to use and config
 * portable - no installation required
 
-![https://github.com/jamesheck2019/CloudGet/blob/master/Screens/1.0/CloudGet_G35SyNEvFc.png](https://github.com/jamesheck2019/CloudGet/blob/master/Screens/1.0/CloudGet_G35SyNEvFc.png)
+![https://i.postimg.cc/t47xWSc4/Cloud-Get-2-LBXIAk-Tn-U.png](https://i.postimg.cc/t47xWSc4/Cloud-Get-2-LBXIAk-Tn-U.png)
 
 ![https://github.com/jamesheck2019/CloudGet/blob/master/Screens/1.0/ureWiz751.png](https://github.com/jamesheck2019/CloudGet/blob/master/Screens/1.0/ureWiz751.png)
